@@ -1,0 +1,7 @@
+﻿mode,T_s,x_akhir_m,y_akhir_m,theta_akhir_deg,max_phi_rad_s
+"Lurus (6, 6)",10.0,3.0,0.0,0.0,6.0
+"Putar di tempat (4, -4)",10.0,0.0,0.0,763.9437,4.0
+"Belok melingkar (8, 4)",10.0,0.1684,0.0327,381.9719,8.0
+Lintasan S (6 +/- 2 sin),10.0,1.08,1.9318,-0.0,8.0
+"Angka 8 (IK, R = 0.4 m)",20.11,0.001,-0.0,0.3581,6.875
+Persegi 1 m (IK),24.0,0.0,-0.0,360.0,5.0

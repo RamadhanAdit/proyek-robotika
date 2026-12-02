@@ -1,0 +1,4 @@
+﻿metode,phiR,phiL,v_m_s,omega_rad_s,R_m,x_akhir_m,y_akhir_m,theta_akhir_deg
+Tanpa batas (ideal),13.5,4.5,0.45,1.5,0.3,-0.0838,0.0119,343.7747
+Clipping per roda,10.0,4.5,0.3625,0.9167,0.3955,-0.1982,0.7376,210.0845
+Penskalaan (rasio tetap),10.0,3.3333,0.3333,1.1111,0.3,-0.2893,0.3794,254.6479

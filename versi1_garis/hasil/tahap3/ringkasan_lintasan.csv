@@ -1,0 +1,7 @@
+﻿kasus,metode,max_phi_rad_s,error_posisi_akhir_m,error_posisi_maks_m,error_theta_maks_deg
+"Angka 8 normal (v=0.25, R=0.4)",tanpa,6.875,1.70e-16,2.37e-16,1.27e-14
+"Angka 8 normal (v=0.25, R=0.4)",clip,6.875,1.70e-16,2.37e-16,1.27e-14
+"Angka 8 normal (v=0.25, R=0.4)",skala,6.875,1.70e-16,2.37e-16,1.27e-14
+"Angka 8 cepat  (v=0.45, R=0.3)",tanpa,13.5,2.22e-16,3.34e-16,5.96e-16
+"Angka 8 cepat  (v=0.45, R=0.3)",clip,10.0,1.49e+00,1.73e+00,1.40e+02
+"Angka 8 cepat  (v=0.45, R=0.3)",skala,10.0,8.73e-01,1.10e+00,9.34e+01
